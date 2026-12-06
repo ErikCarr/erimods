@@ -1,15 +1,20 @@
 {
-  "versao": "1.8.3",
-  "url": "https://github.com/ErikCarr/erimods/releases/download/v1.8.3/EriMods-v1.8.3.exe",
-  "sha256": "2effc4ea1d2f21a3f3d517caccf372906876e246436d26e8388acad7eae737a3",
-  "tamanho": 68968856,
+  "versao": "1.9.0",
+  "url": "https://github.com/ErikCarr/erimods/releases/download/v1.9.0/EriMods-v1.9.0.exe",
+  "sha256": "964aec398a00ac2493c4cba24f3c473cca0b7244f7261195d77e08904a0394ae",
+  "tamanho": 69018008,
   "notas": [
-    "ErikLoader 0.21.0 dentro do app"
+    "Avisos claros quando um mod não carrega por um motivo conhecido: Windows bloqueando os arquivos, Among Us desatualizado, falta o Reactor, mods que não funcionam juntos",
+    "Não aparece mais \"mod não carregou\" por erro dentro da partida",
+    "Perfil novo aproveita a preparação de outro perfil do mesmo jogo e abre mais rápido",
+    "Não deixa apagar um perfil com o jogo dele aberto",
+    "A janela não trava mais ao instalar a atualização ou abrir um app",
+    "O arquivo da Unity que vem quebrado é baixado de novo sozinho"
   ],
-  "data": "2026-11-28",
+  "data": "2026-12-06",
   "loja": "https://loja.erikcarr.workers.dev",
   "lojaAtualizadaEm": "2026-10-05T22:50:08.547Z",
-  "assinatura": "MEYCIQCp+ye24MIyBhR/DjUbqQri804H67q49ienZAkkOotckAIhAKPgELhBRGr0sjH05oTeRDj0UO/R16DHt67OKvByapX/",
+  "assinatura": "MEYCIQC28pR4nfzKiOHBfG1z7KRpehozhR09uvyrRk0KUax+hgIhAP7KV/v3gv8SPW0+e0NtuUCjP7cj7YXtB1CRKqO50rPz",
   "erikloader": {
     "versao": "0.21.0",
     "url": "https://github.com/ErikCarr/erimods/releases/download/erikloader-v0.21.0/ErikLoader.dll",
