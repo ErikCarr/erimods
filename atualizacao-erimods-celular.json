@@ -1,10 +1,12 @@
 {
-  "versao": "1.20.0",
-  "url": "https://github.com/ErikCarr/erimods/releases/download/erimods-celular-v1.20.0/EriMods-Celular-v1.20.0.apk",
-  "sha256": "934b28b35d24b3aa442743dc1db5891ae162531f3652a8cf298db376e21f5da4",
-  "tamanho": 82493691,
+  "versao": "1.20.1",
+  "url": "https://github.com/ErikCarr/erimods/releases/download/erimods-celular-v1.20.1/EriMods-Celular-v1.20.1.apk",
+  "sha256": "715367adc367573081c4fc6db16efcefa8829966cd57bf7f248db80d61ca3c3a",
+  "tamanho": 82526459,
   "notas": [
-    "Mods da loja baixam mais rápido: o mod que não mudou não é baixado de novo a cada partida (carregador ErikLoader 0.21.0)"
+    "Pronto para o Among Us 2026.12.1.",
+    "Se o jogo estiver só esperando um toque para abrir, a tela agora avisa: \"Toque na tela\".",
+    "Em celulares Xiaomi, POCO e Redmi com o erro \"O motor não conseguiu iniciar\", cada nova tentativa usa um jeito diferente de abrir."
   ],
-  "data": "2026-11-28"
+  "data": "2026-12-08"
 }
