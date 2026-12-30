@@ -1,9 +1,9 @@
-assinatura=MEUCIQDN6AiyLMADREpBi6R5sKGLxR8ZMUuzYjtfS8GMsWZY/wIgDtu6ZAXZA/iBhRXXzP92miKvRKOkZAHJEaxFZBLqhK8=
-numero=1
+assinatura=MEUCIBT1uNWYh7ZWohfGViKk0s3VA4Of48M0HYOrbfjHvjVQAiEAj83L6rliecayGoKYuVQdqjt//0Xgl5UisTTHAdbyAOM=
+numero=2
 1.15.1.id=1.15.1-febf61ee72c6
 1.15.1.contrato=1
 1.15.1.tamanho=34791449
 1.15.1.aberto=89829995
 1.15.1.sha256=6fd4dbb01e6f00e5305da9f33cdc39dd7af09e9ac96a992d5c9dce412c0f8fb6
 1.15.1.url=https://github.com/ErikCarr/erimods/releases/download/erikore-motor-1.15.1/erikore-motor-1.15.1.zip
-1.15.1.canal=teste
+1.15.1.canal=todos
